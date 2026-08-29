@@ -56,11 +56,48 @@ PocketOS v1.2.3 and later includes a Terminal runner that actively cycles the la
 
 You may use any whole-number duration from 1 to 180 minutes. A 30-minute run is a good first check; use 60–120 minutes for a stronger memory-stability test.
 
-This automated test covers PocketOS. A stock Onion comparison must remain a separate passive/manual test because Onion's MainUI does not provide a safe built-in way to inject navigation input automatically.
+This automated test covers PocketOS only. Use the paired comparison below when you want results that can be compared with stock Onion.
+
+## Run a fair PocketOS and Onion comparison
+
+PocketOS v1.2.5 and later includes one monitor that uses the **same fields, sample rate, duration, and report** for PocketOS and stock Onion. The two runs are separate—you cannot run two launchers at once—but they become comparable when you use the same device settings and the same simple routine.
+
+Choose a duration of 30 minutes for a first check. Do this once with PocketOS, then once with normal Onion MainUI:
+
+1. In Onion **Terminal**, start the PocketOS run:
+
+   ```sh
+   sh /mnt/SDCARD/launcher-comparison-monitor.sh start pocketos 30
+   ```
+
+2. Exit Terminal, open **PocketOS**, then repeat this five-minute circuit six times: visit each of its main views, move a list highlight five entries, open one list and return, and spend ten seconds in Settings. Do not launch a game or change a setting.
+3. On a separate run, start Onion's monitor:
+
+   ```sh
+   sh /mnt/SDCARD/launcher-comparison-monitor.sh start onion 30
+   ```
+
+4. Exit Terminal to normal Onion MainUI. Repeat the equivalent circuit: visit its main menu sections, move a list highlight five entries, open one list and return, and spend ten seconds in Settings. Again, do not launch a game or change a setting.
+5. Put the SD card in your computer and run one combined report:
+
+   ```sh
+   python3 pocketos-health-report.py --compare /path/to/your/SD-card
+   ```
+
+The report gives each launcher's memory and battery range and its first-to-last RSS change. A steady increase across repeated equal runs is more useful evidence than one isolated result.
+
+You can check or stop the active monitor at any time:
+
+```sh
+sh /mnt/SDCARD/launcher-comparison-monitor.sh status
+sh /mnt/SDCARD/launcher-comparison-monitor.sh stop
+```
+
+The monitor is local-only, stores no game names, and rotates each log at 512 KB. Stock Onion does not expose a safe built-in way to inject navigation from Terminal, so this is deliberately a paired manual routine rather than pretending that its navigation is automated.
 
 ## Record a stock Onion baseline
 
-PocketOS v1.2.4 and later includes a separate monitor for Onion's normal MainUI. It runs in the background after you leave Terminal and records MainUI memory, available system memory, battery, and CPU governor once per minute.
+PocketOS also includes a separate passive monitor for Onion's normal MainUI. Use it for idle battery-drain or idle memory-baseline checks; it is not the fair active comparison above. It runs in the background after you leave Terminal and records MainUI memory, available system memory, battery, and CPU governor once per minute.
 
 1. Open **Terminal** from Onion's Apps section.
 2. Start a 30-minute baseline:
