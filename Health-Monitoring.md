@@ -56,7 +56,7 @@ PocketOS v1.2.3 and later includes a Terminal runner that actively cycles the la
 
 You may use any whole-number duration from 1 to 180 minutes. A 30-minute run is a good first check; use 60–120 minutes for a stronger memory-stability test.
 
-This automated test covers PocketOS. For a stock Onion comparison, use the same duration with the normal Onion launcher open and collect a passive baseline monitor log; Onion's MainUI does not provide a safe built-in way to inject navigation input automatically.
+This automated test covers PocketOS. A stock Onion comparison must remain a separate passive/manual test because Onion's MainUI does not provide a safe built-in way to inject navigation input automatically.
 
 ## Turn it off
 
