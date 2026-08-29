@@ -58,6 +58,33 @@ You may use any whole-number duration from 1 to 180 minutes. A 30-minute run is 
 
 This automated test covers PocketOS. A stock Onion comparison must remain a separate passive/manual test because Onion's MainUI does not provide a safe built-in way to inject navigation input automatically.
 
+## Record a stock Onion baseline
+
+PocketOS v1.2.4 and later includes a separate monitor for Onion's normal MainUI. It runs in the background after you leave Terminal and records MainUI memory, available system memory, battery, and CPU governor once per minute.
+
+1. Open **Terminal** from Onion's Apps section.
+2. Start a 30-minute baseline:
+
+   ```sh
+   sh /mnt/SDCARD/onion-baseline-monitor.sh start 30
+   ```
+
+3. Exit Terminal to return to Onion's normal menu, then leave the Miyoo on for the same duration used for your PocketOS test.
+4. Put the SD card in your computer and run:
+
+   ```sh
+   python3 pocketos-health-report.py --onion /path/to/your/SD-card
+   ```
+
+Use `status` instead of `start 30` to check whether it is running, or `stop` to end it early:
+
+```sh
+sh /mnt/SDCARD/onion-baseline-monitor.sh status
+sh /mnt/SDCARD/onion-baseline-monitor.sh stop
+```
+
+For a fair battery comparison, use the same brightness, Wi-Fi state, volume, SD card, and test duration for both runs. Compare the reports rather than relying on a single battery reading.
+
 ## Turn it off
 
 Delete `.tmp_update/logs/pocketos_health.csv` from the SD card. PocketOS will stop recording immediately on its next start.
