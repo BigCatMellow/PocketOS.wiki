@@ -8,6 +8,7 @@
 
 - [Your Game Library](Your-Game-Library)
 - [Themes and Fonts](Appearance)
+- [Health monitoring](Health-Monitoring)
 - [Troubleshooting](Troubleshooting)
 
 ### Links
