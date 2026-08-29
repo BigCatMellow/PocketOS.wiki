@@ -51,7 +51,7 @@ PocketOS v1.2.3 and later includes a Terminal runner that actively cycles the la
    sh /mnt/SDCARD/pocketos-stress-test.sh 30
    ```
 
-3. Leave the Miyoo on. PocketOS keeps itself awake, changes views, exercises list rendering, font changes, and theme previews, then stops on its own.
+3. The command queues the test. Press **MENU once** to close Terminal; PocketOS then starts the test through Onion's normal launcher. Leave the Miyoo on. PocketOS keeps itself awake, changes views, exercises list rendering, font changes, and theme previews, then stops on its own.
 4. Put the SD card back in your computer and run the health report.
 
 You may use any whole-number duration from 1 to 180 minutes. A 30-minute run is a good first check; use 60–120 minutes for a stronger memory-stability test.
