@@ -40,6 +40,24 @@ PocketOS will add samples to that file. The log is capped at 512 KB; when it is 
 
 The report shows the sampled period, minimum and maximum PocketOS memory use, available memory, battery readings, and the last recorded event.
 
+## Run an unattended active test
+
+PocketOS v1.2.3 and later includes a Terminal runner that actively cycles the launcher without launching any games or saving your theme/font choices.
+
+1. Open **Terminal** from Onion's Apps section.
+2. Run this 30-minute test:
+
+   ```sh
+   sh /mnt/SDCARD/pocketos-stress-test.sh 30
+   ```
+
+3. Leave the Miyoo on. PocketOS keeps itself awake, changes views, exercises list rendering, font changes, and theme previews, then stops on its own.
+4. Put the SD card back in your computer and run the health report.
+
+You may use any whole-number duration from 1 to 180 minutes. A 30-minute run is a good first check; use 60–120 minutes for a stronger memory-stability test.
+
+This automated test covers PocketOS. For a stock Onion comparison, use the same duration with the normal Onion launcher open and collect a passive baseline monitor log; Onion's MainUI does not provide a safe built-in way to inject navigation input automatically.
+
 ## Turn it off
 
 Delete `.tmp_update/logs/pocketos_health.csv` from the SD card. PocketOS will stop recording immediately on its next start.
