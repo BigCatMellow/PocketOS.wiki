@@ -10,6 +10,7 @@
 - [Themes and Fonts](Appearance)
 - [Health monitoring](Health-Monitoring)
 - [Safety, logs, and release notes](Safety-and-Release-Notes)
+- [Development and incident history](Development-and-Incident-History)
 - [Troubleshooting](Troubleshooting)
 
 ### Links

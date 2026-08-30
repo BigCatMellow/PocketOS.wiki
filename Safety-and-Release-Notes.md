@@ -77,6 +77,8 @@ The release workflow also checks the ZIP before publishing it. If you review the
 | v1.2.7 | Fixed the stress-test handoff: Terminal closes before PocketOS starts. |
 | v1.2.8 | Keeps Onion awake only while the requested stress test is running, then removes that temporary safeguard. |
 
+For the observed problems, evidence, fixes, and retest results behind those entries, read [Development and incident history](Development-and-Incident-History).
+
 ## Reporting a problem
 
 Open an issue with:
