@@ -68,6 +68,8 @@ The release workflow also checks the ZIP before publishing it. If you review the
 
 | Version | Change |
 |---|---|
+| v1.1.0 | Added fail-open stock-Onion fallback, atomic launcher/settings writes, path-length validation, installer/uninstall recovery, and release checks. |
+| v1.2.0 | Introduced the five-section handheld launcher, central Settings category, real library counts, and renderer checks. |
 | v1.2.1 | Right on the D-pad no longer launches games. |
 | v1.2.2 | Added bounded, opt-in local health monitoring. |
 | v1.2.3 | Added the PocketOS automated stress-test runner. |

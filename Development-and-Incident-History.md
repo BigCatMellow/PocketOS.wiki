@@ -8,6 +8,8 @@ Raw SD-card debug logs are **not** published because they can contain device ser
 
 | Version | Public change |
 |---|---|
+| v1.1.0 | First archived PocketOS release: based on Onion 4.3.1-1; added fail-open stock-MainUI fallback, atomic writes for settings and launch commands, path-length rejection, installer/uninstall recovery, and launcher/packaging/checksum tests. |
+| [v1.2.0](https://github.com/BigCatMellow/PocketOS/releases/tag/v1.2.0) | Rebuilt the launcher around the five-category handheld layout; added real library counts, direct Browse favorite/options actions, shoulder-button navigation separation, and representative-data renderer checks. |
 | [v1.2.1](https://github.com/BigCatMellow/PocketOS/commit/b1af95abf1f954f20253e6b6511aab8bcd42311f) | Fixed the Right D-pad so it no longer launches games. |
 | [v1.2.2](https://github.com/BigCatMellow/PocketOS/commit/2b74dd0c601b687e9b7efeec8e98ed7721f9f353) | Added bounded, opt-in local health monitoring. |
 | [v1.2.3](https://github.com/BigCatMellow/PocketOS/commit/de7b326ff4d8ffd74ee915f0bb53410e7956443a) | Added the PocketOS automated stress-test runner. |
@@ -16,6 +18,8 @@ Raw SD-card debug logs are **not** published because they can contain device ser
 | [v1.2.6](https://github.com/BigCatMellow/PocketOS/commit/d882b26570b03c9d2786d7958ede88e2dd95a83b) | Fixed health-memory parsing. |
 | [v1.2.7](https://github.com/BigCatMellow/PocketOS/commit/d3694fe42c54b1d570a5189106f7db5190d18a84) | Fixed the stress-test handoff after Terminal closes. |
 | [v1.2.8](https://github.com/BigCatMellow/PocketOS/commit/fec526bf40bfe363c3a07f6a8cdc384decf8f9fd) | Keeps Onion awake for a requested stress test, then removes the temporary keep-awake flag. |
+
+The v1.1.0 and v1.2.0 entries were recovered from the archived release changelogs, rather than reconstructed from memory.
 
 ## Incidents found during testing
 
