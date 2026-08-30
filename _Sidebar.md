@@ -15,6 +15,7 @@
 - [Safety, logs, and release notes](Safety-and-Release-Notes)
 - [Early release history](Early-Release-History)
 - [Development and incident history](Development-and-Incident-History)
+- [Observed device and storage incidents](Observed-Device-and-Storage-Incidents)
 - [Troubleshooting](Troubleshooting)
 
 ### Links

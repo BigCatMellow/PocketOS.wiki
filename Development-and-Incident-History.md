@@ -25,6 +25,8 @@ For the complete retained evidence from the early carousel prototype through v1.
 
 The archives also contain a full copy of upstream Onion source and documentation. That upstream material is useful context, but it is not represented here as PocketOS-authored work. PocketOS-specific historical facts are limited to its overlay, installer/runtime integration, tests, release artifacts, and design notes.
 
+For the retained real-device evidence behind the “would it boot?” and SD-card questions—including the difference between normal launcher exits, Onion’s idle timeout, and host-observed FAT/reader failures—see [Observed device and storage incidents](Observed-Device-and-Storage-Incidents).
+
 ## Incidents found during testing
 
 ### 1. Health samples initially had unavailable memory values
