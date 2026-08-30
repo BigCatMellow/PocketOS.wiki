@@ -32,3 +32,5 @@ PocketOS has five main sections. Use **L** and **R** to move between them.
 ## Need help?
 
 Read [Troubleshooting](Troubleshooting) first. If you still need help, open an issue on the [PocketOS repository](https://github.com/BigCatMellow/PocketOS/issues) and include your Onion version, PocketOS version, and a short description of what happened.
+
+For release history, recovery behavior, diagnostic logs, and published test evidence, read [Safety, logs, and release notes](Safety-and-Release-Notes).
