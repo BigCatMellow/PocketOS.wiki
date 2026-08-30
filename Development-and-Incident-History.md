@@ -19,7 +19,9 @@ Raw SD-card debug logs are **not** published because they can contain device ser
 | [v1.2.7](https://github.com/BigCatMellow/PocketOS/commit/d3694fe42c54b1d570a5189106f7db5190d18a84) | Fixed the stress-test handoff after Terminal closes. |
 | [v1.2.8](https://github.com/BigCatMellow/PocketOS/commit/fec526bf40bfe363c3a07f6a8cdc384decf8f9fd) | Keeps Onion awake for a requested stress test, then removes the temporary keep-awake flag. |
 
-The v1.1.0 and v1.2.0 entries were recovered from the archived release changelogs, rather than reconstructed from memory.
+The v1.1.0 and v1.2.0 entries were recovered from archived source, manifests, build scripts, and release changelogs—not reconstructed from memory. The v1.2.0 archive identifies its Onion 4.3.1-1 input and pinned build toolchain; its release script verifies the stock runtime baseline, runs its test suite, verifies a per-file manifest, and tests the final ZIP.
+
+The archives also contain a full copy of upstream Onion source and documentation. That upstream material is useful context, but it is not represented here as PocketOS-authored work. PocketOS-specific historical facts are limited to its overlay, installer/runtime integration, tests, release artifacts, and design notes.
 
 ## Incidents found during testing
 

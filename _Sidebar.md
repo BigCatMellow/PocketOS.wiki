@@ -9,6 +9,8 @@
 - [Your Game Library](Your-Game-Library)
 - [Themes and Fonts](Appearance)
 - [Health monitoring](Health-Monitoring)
+- [Architecture and compatibility](Architecture-and-Compatibility)
+- [Validation and release process](Validation-and-Release-Process)
 - [Safety, logs, and release notes](Safety-and-Release-Notes)
 - [Development and incident history](Development-and-Incident-History)
 - [Troubleshooting](Troubleshooting)
