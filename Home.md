@@ -36,3 +36,5 @@ Read [Troubleshooting](Troubleshooting) first. If you still need help, open an i
 For release history, recovery behavior, diagnostic logs, and published test evidence, read [Safety, logs, and release notes](Safety-and-Release-Notes).
 
 Want to understand how PocketOS fits alongside Onion? Read [Architecture and compatibility](Architecture-and-Compatibility). For the checks behind a release and what each one can (and cannot) demonstrate, see [Validation and release process](Validation-and-Release-Process).
+
+For a detailed, evidence-based account of the project from the early launcher experiments through the current tagged fixes, read [Project provenance and development timeline](Project-Provenance-and-Development-Timeline).
